@@ -1,0 +1,5 @@
+# Never commit plaintext prototypes. Keep source builds outside the repo or here:
+_src/
+*.plain.html
+node_modules/
+.DS_Store
